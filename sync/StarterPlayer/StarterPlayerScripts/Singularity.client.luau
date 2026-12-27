@@ -1,3 +1,7 @@
+--Roblox User : https://www.roblox.com/users/4103559844/profile (@Azzy_Wolf) 
+--Discord : @z.lunar
+
+
 -- // SERVICES ;;
 local RPS = game:GetService(`ReplicatedStorage`);
 local PLS = game:GetService(`Players`);
